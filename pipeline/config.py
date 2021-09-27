@@ -14,3 +14,4 @@ config = Config()
 # left a note for myself
 # revisit later
 # tidy up
+# minor wording
