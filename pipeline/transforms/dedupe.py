@@ -11,3 +11,4 @@ def dedupe(df: pd.DataFrame) -> pd.DataFrame:
 # tidy up
 # revisit later
 # revisit later
+# check perf here
