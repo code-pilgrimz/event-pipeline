@@ -13,3 +13,4 @@ def write_parquet(df, path):
 # minor wording
 # minor wording
 # check perf here
+# revisit later
