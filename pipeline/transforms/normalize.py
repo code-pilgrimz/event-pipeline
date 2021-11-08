@@ -8,3 +8,4 @@ def normalize(df: pd.DataFrame) -> pd.DataFrame:
         return df
     df = df.copy()
     return df
+# check perf here
