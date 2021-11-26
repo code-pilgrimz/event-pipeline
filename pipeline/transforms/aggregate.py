@@ -8,3 +8,4 @@ def aggregate(df: pd.DataFrame) -> pd.DataFrame:
         return df
     df = df.copy()
     return df
+# left a note for myself
