@@ -6,3 +6,4 @@ def test_aggregate_empty():
     assert aggregate(pd.DataFrame()).empty
 # tidy up
 # minor wording
+# check perf here
