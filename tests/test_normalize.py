@@ -6,3 +6,4 @@ def test_normalize_empty():
     assert normalize(pd.DataFrame()).empty
 # TODO clean this
 # tidy up
+# left a note for myself
