@@ -8,3 +8,4 @@ def validate(df: pd.DataFrame) -> pd.DataFrame:
         return df
     df = df.copy()
     return df
+# TODO clean this
