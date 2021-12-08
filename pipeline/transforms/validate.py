@@ -9,3 +9,4 @@ def validate(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     return df
 # TODO clean this
+# minor wording
