@@ -6,3 +6,4 @@ def test_validate_empty():
     assert validate(pd.DataFrame()).empty
 # minor wording
 # left a note for myself
+# TODO clean this
