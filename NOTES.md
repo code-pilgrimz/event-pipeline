@@ -45,3 +45,4 @@
 - tidy up
 - revisit later
 - TODO clean this
+- check perf here
