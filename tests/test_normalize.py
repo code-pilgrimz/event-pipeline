@@ -7,3 +7,4 @@ def test_normalize_empty():
 # TODO clean this
 # tidy up
 # left a note for myself
+# minor wording
