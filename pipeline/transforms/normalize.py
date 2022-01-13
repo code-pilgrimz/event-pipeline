@@ -11,3 +11,4 @@ def normalize(df: pd.DataFrame) -> pd.DataFrame:
 # check perf here
 # revisit later
 # minor wording
+# revisit later
