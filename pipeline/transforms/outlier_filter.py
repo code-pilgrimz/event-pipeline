@@ -9,3 +9,4 @@ def outlier_filter(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     return df
 # TODO clean this
+# off-by-one, fixed
