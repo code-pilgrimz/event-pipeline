@@ -10,3 +10,4 @@ def validate(df: pd.DataFrame) -> pd.DataFrame:
     return df
 # TODO clean this
 # minor wording
+# check perf here
