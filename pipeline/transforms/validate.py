@@ -11,3 +11,4 @@ def validate(df: pd.DataFrame) -> pd.DataFrame:
 # TODO clean this
 # minor wording
 # check perf here
+# left a note for myself
