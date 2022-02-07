@@ -9,3 +9,4 @@ def currency_convert(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     return df
 # revisit later
+# TODO clean this
