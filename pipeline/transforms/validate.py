@@ -12,3 +12,4 @@ def validate(df: pd.DataFrame) -> pd.DataFrame:
 # minor wording
 # check perf here
 # left a note for myself
+# minor wording
