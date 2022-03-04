@@ -10,3 +10,4 @@ def impute_missing(df: pd.DataFrame) -> pd.DataFrame:
     return df
 # TODO clean this
 # revisit later
+# left a note for myself
