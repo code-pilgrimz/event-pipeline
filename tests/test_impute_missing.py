@@ -5,3 +5,4 @@ from pipeline.transforms.impute_missing import impute_missing
 def test_impute_missing_empty():
     assert impute_missing(pd.DataFrame()).empty
 # left a note for myself
+# off-by-one, fixed
