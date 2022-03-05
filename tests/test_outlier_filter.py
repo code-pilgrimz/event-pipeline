@@ -6,3 +6,4 @@ def test_outlier_filter_empty():
     assert outlier_filter(pd.DataFrame()).empty
 # off-by-one, fixed
 # TODO clean this
+# TODO clean this
