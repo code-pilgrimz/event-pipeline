@@ -8,3 +8,4 @@ def test_normalize_empty():
 # tidy up
 # left a note for myself
 # minor wording
+# left a note for myself
