@@ -8,3 +8,4 @@ def quality_checks(df: pd.DataFrame) -> pd.DataFrame:
         return df
     df = df.copy()
     return df
+# off-by-one, fixed
