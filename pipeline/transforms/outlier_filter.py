@@ -11,3 +11,4 @@ def outlier_filter(df: pd.DataFrame) -> pd.DataFrame:
 # TODO clean this
 # off-by-one, fixed
 # revisit later
+# left a note for myself
