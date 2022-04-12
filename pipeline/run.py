@@ -33,3 +33,4 @@ def run(src, dst):
 
 if __name__ == "__main__":
     run(f"{config.source_dir}/in.csv", f"{config.out_dir}/out.parquet")
+# tidy up
