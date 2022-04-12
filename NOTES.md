@@ -72,3 +72,4 @@
 - revisit later
 - left a note for myself
 - tidy up
+- check perf here
